@@ -1,9 +1,117 @@
 *{
     font-family: Arial, Verdana, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+}
+header
+{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem;
+}
+.profile
+{
+    margin-left: 25%;
+    max-width:30%;
+    border-radius: 43%;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+.profile:hover, .intro:hover, .vaardigheden:hover, .diplomas:hover, .taalkennis:hover
+{
+    box-shadow: 2px 2px 5px #888888;
+}
+body
+{
+    background: linear-gradient(180deg, #c1d1f5, #c9d1de);
+}
+h1
+{
+    margin-top: 4rem;
+    font-size: 4rem;
+    color: #3a3a3a;
+    font-weight: bold;
+}
+.titleDescription
+{
+    margin-top: 1rem;
+    letter-spacing: 2px;
+    font-size: 1.5rem;
+    color: #3a3a3a;
+}
+main
+{
+    flex-direction: column;
+    display: flex;
+    background: #e2e7f3;
+    margin: auto 8% auto 8%;
+    padding: 20px 40px 20px 40px;
+}
+.intro
+{
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    padding: 20px;
+    background: #d6d9e5;
+    border-radius: 15px;
+    font-size: 2rem;
+    color: #a1b0d0;
+}
+.intro p
+{
+    font-size: 1.05rem;
+    margin-top: 1%;
+    margin-left: 3%;
+    padding-top: 10px;
+    text-align: justify;
+    color: #3a3a3a;
+}
+.diplomas
+{
+    display: flex;
+    flex-direction: row;
+    background: yellow;
+}
+.taalkennis li
+{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+.taalkennis li:nth-child(even)
+{
+    justify-content: center;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    background-color: #f2e6f5;
+}
+.taalkennis li:nth-child(odd)
+{
+    justify-content: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    background-color: #ffffff;
+}
+.taal
+{
+    font-size: 150%;
+    font-weight: bold;
+}
+.niveau
+{
+    font-size: 100%;
+    font-style: italic;
 }
 .bold{
     font-weight: bold;
 }
 .italic{
     font-style: italic;
+}
+
+article.diplomas ul {
+    margin: 0;
 }
