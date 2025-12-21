@@ -48,6 +48,11 @@ main
     margin: auto 8% auto 8%;
     padding: 20px 40px 20px 40px;
 }
+h3
+{
+    color: #a1b0d0;
+    font-size: 2rem;
+}
 .intro
 {
     text-align: left;
@@ -57,8 +62,7 @@ main
     padding: 20px;
     background: #d6d9e5;
     border-radius: 15px;
-    font-size: 2rem;
-    color: #a1b0d0;
+
 }
 .intro p
 {
@@ -72,8 +76,45 @@ main
 .diplomas
 {
     display: flex;
-    flex-direction: row;
-    background: yellow;
+    flex-direction: column;
+    margin: 20px;
+    border-radius: 15px;
+    padding: 20px;
+    background: #d6d9e5;
+}
+.diplomas ul
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 0.5rem;
+    list-style: none;
+    padding-top: 2%;
+    color: #3a3a3a;
+    min-height: 150px
+}
+.diplomas ul li
+{
+    padding-top: 10px;
+}
+.vaardigheden
+{
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    border-radius: 15px;
+    background: #d6d9e5;
+    padding: 20px;
+}
+.vaardigheden ul
+{
+    list-style-type: square;
+    gap: 0.5rem;
+    color: #3a3a3a;
+}
+.vaardigheden ul li
+{
+    padding-top: 10px;
 }
 .taalkennis li
 {
